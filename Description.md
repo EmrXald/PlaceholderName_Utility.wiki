@@ -1,0 +1,3 @@
+This project is an attempt of organising different things I have explored in programming over the past 1/2 year. Here I will commit code snippets about new programming techniques and patterns I learn about and explore in a smaller environment. I also try to have concrete goals with the programming methods I explore so there will be ideas of how I would/could use the things I have learned!
+
+The things I commit could be anything from exploring how to use variadic templates and their uses to bare-bone implementations of whole systems I find intriguing like ECS. When it comes to whole systems it usually stems from seeing someone else's sick implementation and wanting to write my own one to understand how it works and more importantly what makes it work and why.
